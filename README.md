@@ -2,7 +2,7 @@
 
 # Hey, I'm Khaled Ben Abderrahmen 👋
 
-<a href="https://khaledxab.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1F5FAF&center=true&vCenter=true&width=640&lines=Senior+Full-Stack+Developer;Co-Founder+%26+CTO+%40+Dar+Dev;Next.js+%C2%B7+NestJS+%C2%B7+Go+%C2%B7+Python+%C2%B7+Flutter;Open+to+remote+roles+and+freelance+missions" alt="Senior Full-Stack Developer · Co-Founder & CTO @ Dar Dev" /></a>
+<a href="https://khaledxab.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1F5FAF&center=true&vCenter=true&width=640&lines=Senior+Full-Stack+Developer;Founder+%40+XAB+Solutions;Co-Founder+%26+CTO+%40+Dar+Dev;Next.js+%C2%B7+NestJS+%C2%B7+Go+%C2%B7+Python+%C2%B7+Flutter;Open+to+remote+roles+and+freelance+missions" alt="Senior Full-Stack Developer · Co-Founder & CTO @ Dar Dev" /></a>
 
 📍 Tunis, Tunisia 🇹🇳 · UTC+1, European working hours · **Open to remote roles and freelance missions**
 
@@ -26,6 +26,7 @@ NestJS apps in TypeScript, backend services and command-line tools in Go, Python
 production infrastructure end to end: Docker and Kubernetes, Terraform, monitoring and zero-downtime deploys.
 Native Arabic, fluent English and French, so building RTL and multilingual products comes naturally.
 
+- 🚀 **Founder @ [XAB Solutions](https://xab.tn)** (Nov 2026 - present): digital studio and managed cloud, with our own products below
 - 🏢 **Co-Founder & CTO @ Dar Dev** (2023 - present): architecture, stack, code review and infrastructure for all of the company's products
 - 🌾 **Freelance**: Ifarming (Flutter AgriTech app, App Store) · Minduos (Python microservices, CI/CD, 99.5%+ uptime)
 - 🎓 Software Engineering Program, **Holberton School** Tunis (2020 - 2022)
@@ -37,6 +38,14 @@ Native Arabic, fluent English and French, so building RTL and multilingual produ
 
 > 🔒 Most of my best work lives in **private repositories** (company and client code).
 > I'm happy to walk through the architecture and code of any of these in a call: just [email me](mailto:khaled@khaledxab.com).
+
+### ☁️ [XAB Solutions](https://xab.tn) · products I built and run · *live*
+| Product | What it does | Stack |
+|---|---|---|
+| **[XAB Cloud](https://cloud.xab.tn)** | Client portal for our managed servers: each client signs in and sees and controls only their own servers (isolation covered by tests). 11 client servers in production, with nightly off-site backups, monitoring and our own mail platform (SPF, DKIM, DMARC at reject). | Go · SQLite · Docker · Nginx |
+| **[Agent office](https://xab.tn/bureau-agents-ia/)** | Phone-first control room for a team of long-running AI agents on a private server: an inbox of what needs you, every tool call in the chat, questions answered with buttons, a task board synced with Linear, voice notes, password + TOTP login. Sold as a managed setup. | Go (standard library) · vanilla JS · tmux · Linear API |
+| **[AI WhatsApp assistant](https://xab.tn/assistant-whatsapp/)** | Answers customers in Tunisian Derja, French, Arabic and English on a business's own number, from its own prices and hours, and hands over to a person for orders and payments. Live on our own number. | Python · SQLite · LLM |
+| **[Lisa Guard](https://lisa.xab.tn)** | *In development:* a small box a company plugs into its network that finds the machines, checks them and repairs what it can with the owner's yes. Product site in three languages. | Go · Debian · React 19 · Vite |
 
 ### 🌟 [Hesabi](https://hesabi.tn) · multi-tenant ERP SaaS · *live*
 ERP for Tunisian businesses and accounting firms: invoicing, POS, stock, purchasing, payroll and accounting, plus an
